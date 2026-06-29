@@ -1,0 +1,8 @@
+streamlit==1.53.1
+pandas==3.0.2
+numpy==2.4.2
+yfinance==1.1.0
+plotly==6.0.0
+matplotlib==3.10.9
+mplfinance==0.12.10b0
+reportlab==4.4.5
